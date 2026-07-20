@@ -1,0 +1,12 @@
+path: /Users/jerin/Downloads/Civic MInd Ai/civicmind/services/ai-service/data/civic_dataset
+train: images/train
+val: images/val
+
+names:
+  0: pothole
+  1: garbage_pile
+  2: broken_streetlight
+  3: waterlogging
+  4: damaged_road
+  5: open_drain
+  6: fallen_tree

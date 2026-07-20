@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  CivicMind AI Service — requirements.txt
+#  Python 3.10+ required
+# ─────────────────────────────────────────────────────────────────────────────
+
+# API framework
+fastapi>=0.115.5
+uvicorn[standard]>=0.32.1
+
+# YOLOv8 (vision / object detection)
+ultralytics>=8.3.55
+Pillow>=10.4.0
+opencv-python-headless>=4.10.0.84
+
+# NLP (text classification)
+scikit-learn>=1.5.2
+nltk>=3.9.1
+
+# XGBoost (priority ranking)
+xgboost>=2.1.3
+numpy>=2.1.0
+pandas>=2.2.3
+
+# Duplicate detection — sentence embeddings
+sentence-transformers>=3.3.1
+
+# Supabase (write results back from service)
+supabase>=2.9.1
+
+# HTTP client (for downloading images)
+httpx>=0.28.1

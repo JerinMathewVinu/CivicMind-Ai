@@ -1,0 +1,50 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# Build
+dist
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Misc
+.vercel
+.claude/
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.cache
+.venv
+venv/
+ENV/
+
