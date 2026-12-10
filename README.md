@@ -425,7 +425,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Parth Verma**
+**Jerin**
 
 Built with ❤️ for smarter, more responsive cities.
 
